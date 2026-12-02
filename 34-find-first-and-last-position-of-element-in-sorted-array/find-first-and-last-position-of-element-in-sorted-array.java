@@ -21,6 +21,7 @@ class Solution {
             else {
                 right = mid - 1;
             }
+        
         }
 
         left = 0;
